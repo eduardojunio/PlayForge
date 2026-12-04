@@ -1,7 +1,7 @@
 from PIL import Image, ImageDraw
 
 
-def draw() -> Image.Image:
+def _draw_lantern() -> Image.Image:
     image = Image.new("RGBA", (32, 32))
     pen = ImageDraw.Draw(image)
 
@@ -47,3 +47,7 @@ def draw() -> Image.Image:
     pen.line([(7, 28), (20, 28)], fill=bronze_shadow)
 
     return image
+
+
+def draw_animations():
+    return {"idle": {"frames": [(_draw_lantern(), 100)], "playback": "once"}}

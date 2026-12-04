@@ -1,6 +1,9 @@
 {
   "subject": "An original brass miner's lantern with amber glass for a tile-based fantasy RPG",
-  "size": [32, 32],
+  "size": [
+    32,
+    32
+  ],
   "min_margin": 2,
   "max_colors": 16,
   "art_direction": [
@@ -13,5 +16,9 @@
     "At 1x, can you tell the bright front pane from the darker side pane?",
     "At 6x, do the brass highlights consistently suggest light from the upper left?",
     "Do the silhouette and glass stay readable on both dark stone and light ground?"
+  ],
+  "origin": [
+    16,
+    29
   ]
 }

@@ -1,0 +1,24 @@
+{
+  "subject": "An original magical spellbook with the letter E on its cover, spooky and visually rich",
+  "size": [
+    44,
+    32
+  ],
+  "min_margin": 2,
+  "max_colors": 16,
+  "art_direction": [
+    "Draw a closed violet spellbook in three-quarter view, with a raised spine, aged pages, and tarnished metal fittings.",
+    "Make the uppercase E the brightest cover detail. Surround it with an engraved oval and spectral accents.",
+    "Keep the spine fixed while the front cover swings open to reveal aged pages and a glowing seal. Reverse the motion with quicker timing for closing."
+  ],
+  "review": [
+    "At 1x, do the spine and page block make the silhouette read as a closed book?",
+    "Is the uppercase E readable at 1x on both backgrounds?",
+    "At 6x, do the engraving, metal fittings, aged pages, and wisps add detail while leaving the E easy to find?",
+    "Do both clips keep the spine planted and show a clear progression between the closed cover and the open spread?"
+  ],
+  "origin": [
+    20,
+    24
+  ]
+}
