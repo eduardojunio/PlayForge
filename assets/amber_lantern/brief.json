@@ -1,0 +1,17 @@
+{
+  "subject": "An original brass miner's lantern with amber glass for a tile-based fantasy RPG",
+  "size": [32, 32],
+  "min_margin": 2,
+  "max_colors": 16,
+  "art_direction": [
+    "Draw a squat hexagonal body with a loop handle, a flared cap, and a heavy foot.",
+    "Show the cap and two faces from a slightly elevated three-quarter view.",
+    "Use dark bronze framing, warm glass with a small bright core, and upper-left highlights."
+  ],
+  "review": [
+    "At 1x, does the silhouette read as a lantern, with the handle and base clearly distinct?",
+    "At 1x, can you tell the bright front pane from the darker side pane?",
+    "At 6x, do the brass highlights consistently suggest light from the upper left?",
+    "Do the silhouette and glass stay readable on both dark stone and light ground?"
+  ]
+}
